@@ -1,0 +1,24 @@
+predicted_anomaly,risk_tier,risk_label,confidence
+0.4533466,3,Stable vegetation,1.0
+0.7687532,3,Stable vegetation,1.0
+0.8949435,3,Stable vegetation,1.0
+0.89594984,3,Stable vegetation,1.0
+0.73640275,3,Stable vegetation,1.0
+0.15492263,3,Stable vegetation,1.0
+-0.57456744,2,Moderate risk,0.10457612850104081
+-1.0524913,1,High risk,0.06418459159577143
+-1.0934948,0,Critical degradation,0.0071316212884192185
+-0.90446997,2,Moderate risk,0.10606916772924717
+-0.48867258,3,Stable vegetation,0.04481834078616046
+0.045888804,3,Stable vegetation,0.9745656418948855
+0.5095383,3,Stable vegetation,1.0
+0.7840016,3,Stable vegetation,1.0
+0.89096904,3,Stable vegetation,1.0
+0.88555694,3,Stable vegetation,1.0
+0.74048734,3,Stable vegetation,1.0
+0.28503212,3,Stable vegetation,1.0
+-0.40304556,3,Stable vegetation,0.19374696363442595
+-0.9370103,2,Moderate risk,0.049472703973669784
+-1.100213,0,Critical degradation,0.018816394085828667
+-0.9776453,1,High risk,0.021202587417286967
+-0.64027905,2,Moderate risk,0.21886644927177767
